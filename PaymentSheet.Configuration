@@ -1,0 +1,4 @@
+var configuration = PaymentSheet.Configuration()
+configuration.defaultBillingDetails.name = "Sherry Woodruff"
+configuration.defaultBillingDetails.email = "sherry@viviarentals.com"
+configuration.defaultBillingDetails.phone = "866-983-4375"
